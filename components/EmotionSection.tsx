@@ -1,5 +1,6 @@
 const SLIDER_DOTS = 14;
-const SLIDER_FILL_PERCENTAGE = 30;
+const SLIDER_FILL_PERCENTAGE = 28;
+const EMOJI_POSITION = 28;
 
 export default function EmotionSection() {
   return (
@@ -47,7 +48,10 @@ export default function EmotionSection() {
         ">
           <div className="relative flex items-center">
             {/* LEFT FILLED PART */}
-            <div className={`absolute left-0 top-1/2 -translate-y-1/2 h-full w-[${SLIDER_FILL_PERCENTAGE}%] bg-[#efe8b8] rounded-full`} />
+            <div 
+              style={{ width: `${SLIDER_FILL_PERCENTAGE}%` }}
+              className="absolute left-0 top-1/2 -translate-y-1/2 h-full bg-[#efe8b8] rounded-full" 
+            />
 
             {/* RIGHT DOTS */}
             <div className="flex justify-between items-center w-full relative z-10">
@@ -65,7 +69,10 @@ export default function EmotionSection() {
         </div>
 
         {/* Emoji Thumb */}
-        <div className={`absolute top-1/2 left-[${SLIDER_FILL_PERCENTAGE}%] -translate-y-1/2 z-20`}>
+        <div 
+          style={{ left: `${EMOJI_POSITION}%` }}
+          className="absolute top-1/2 -translate-x-1/2 -translate-y-1/2 z-20"
+        >
           <div className="
             w-7 h-7
             bg-white
